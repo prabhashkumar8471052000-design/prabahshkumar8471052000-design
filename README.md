@@ -16,6 +16,6 @@ Git workflows, API interaction, and Markdown documentation
 ## Currently Working On
 - Semester 1 lab projects and building daily problem-solving habits
 ## Connect With Me
-- LinkedIn : [Your LinkedIn Profile URL]
-- Email : [Your college email address]
+- LinkedIn : [www.linkedin.com/in/prabhash-kumar-0b31b8431]
+- Email : [2601010095@krmu.edu.in]
 -
